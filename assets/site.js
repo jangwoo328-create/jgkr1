@@ -215,3 +215,6 @@
     if(e.target.tagName==='DIALOG'&&e.target.classList.contains('sheet'))e.target.close();
   });
 })();
+
+/* 아이폰 사파리에서 손가락을 댄 칸의 :active 색이 보이도록 */
+document.addEventListener("touchstart",function(){},{passive:true});
