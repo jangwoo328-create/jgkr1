@@ -6,12 +6,32 @@
     <atom:link href="https://jangwoo328-create.github.io/jgkr1/rss.xml" rel="self" type="application/rss+xml"/>
     <description>정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:23:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:32:00 +0900</lastBuildDate>
     <image>
       <url>https://jangwoo328-create.github.io/jgkr1/images/db6368d7.jpg</url>
       <title>정관고려한의원</title>
       <link>https://jangwoo328-create.github.io/jgkr1/</link>
     </image>
+    <item>
+      <title>뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요? — 진료실에서 흔히 보는 뒷머리 두통 네 가지</title>
+      <link>https://jangwoo328-create.github.io/jgkr1/column-19.html</link>
+      <guid isPermaLink="true">https://jangwoo328-create.github.io/jgkr1/column-19.html</guid>
+      <category>칼럼</category>
+      <pubDate>Tue, 15 Dec 2026 12:32:00 +0900</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://jangwoo328-create.github.io/jgkr1/images/column-19-hero.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;뒷머리 두통은 머리 속보다 목·어깨 근육과 신경에서 오는 경우가 많습니다. 근육성 두통, 후두신경통(대후두신경 포착), 경추성 두통, 감기 기운 두통의 특징과 먼저 병원에 가야 하는 위험 신호, 약물과용두통과 아세트아미노펜 중복 복용, 한의원 치료와 집에서 하는 관리를 정리했습니다.&lt;/p&gt;</description>
+      <enclosure url="https://jangwoo328-create.github.io/jgkr1/images/column-19-hero.jpg" length="67060" type="image/jpeg"/>
+      <media:content url="https://jangwoo328-create.github.io/jgkr1/images/column-19-hero.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>목디스크 예방을 위한 5가지 생활습관 — 목뼈 건강을 지키는 일상 관리법</title>
+      <link>https://jangwoo328-create.github.io/jgkr1/column-18.html</link>
+      <guid isPermaLink="true">https://jangwoo328-create.github.io/jgkr1/column-18.html</guid>
+      <category>칼럼</category>
+      <pubDate>Mon, 14 Dec 2026 13:20:00 +0900</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://jangwoo328-create.github.io/jgkr1/images/column-18-hero.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;목디스크를 막는 다섯 가지 생활습관. 고개를 60도 숙이면 목에 27kg 가까운 무게가 걸립니다. 스마트폰·컴퓨터·소파 자세, 자세를 자주 바꾸는 법, 내 목에 맞는 베개 높이, 집에서 하는 턱 당기기와 날개뼈 모으기 운동을 정리했습니다.&lt;/p&gt;</description>
+      <enclosure url="https://jangwoo328-create.github.io/jgkr1/images/column-18-hero.jpg" length="71111" type="image/jpeg"/>
+      <media:content url="https://jangwoo328-create.github.io/jgkr1/images/column-18-hero.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>목과 등통증이 팔까지 내려가면 목디스크일까요? — 증상부터 수술이 필요한 경우, 좋아지는 신호까지</title>
       <link>https://jangwoo328-create.github.io/jgkr1/column-17.html</link>
