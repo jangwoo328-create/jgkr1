@@ -218,3 +218,10 @@
 
 /* 아이폰 사파리에서 손가락을 댄 칸의 :active 색이 보이도록 */
 document.addEventListener("touchstart",function(){},{passive:true});
+/* 부위별 칼럼 찾기 */
+(function(){var m=document.getElementById("bodymap");if(!m)return;var cards=[].slice.call(document.querySelectorAll(".col-list .colcard")),chips=[].slice.call(m.querySelectorAll(".bm-chip")),dots=[].slice.call(m.querySelectorAll(".bm-dot")),st=m.querySelector(".bm-status");
+function has(c,p){return(" "+(c.getAttribute("data-parts")||"")+" ").indexOf(" "+p+" ")>-1}
+chips.forEach(function(b){var p=b.getAttribute("data-part"),n=0;cards.forEach(function(c){if(p==="all"||has(c,p))n++});b.querySelector("span").textContent=n;if(!n&&p!=="all")b.hidden=true});
+function pick(p,scroll){var n=0,name="";chips.forEach(function(b){var on=b.getAttribute("data-part")===p;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");if(on)name=b.firstChild.nodeValue});dots.forEach(function(d){d.classList.toggle("on",d.getAttribute("data-part")===p)});m.classList.toggle("picked",p!=="all");var first=null;cards.forEach(function(c){var show=p==="all"||has(c,p);c.classList.toggle("bm-hide",!show);if(show){n++;if(!first)first=c}});st.innerHTML=p==="all"?"":"<b>"+name+"</b> 칼럼 "+n+"편";if(scroll&&first&&window.innerWidth<760){var y=first.getBoundingClientRect().top+window.pageYOffset-90;window.scrollTo({top:y,behavior:"smooth"})}}
+chips.forEach(function(b){b.addEventListener("click",function(){pick(b.getAttribute("data-part"),true)})});
+dots.forEach(function(d){d.addEventListener("click",function(){var p=d.getAttribute("data-part");pick(d.classList.contains("on")?"all":p,true)})});})();
