@@ -739,3 +739,8 @@ dialog.sheet[open] .sheet-in{animation:sheetUp .22s ease-out}
 @media (min-width:760px){.bodymap{padding:26px 24px 22px}.bm-fig{width:200px}}
 .bm-hit{fill:transparent}
 @media (min-width:760px){#column .colwrap{align-items:start}}
+.bm-chip[data-part="essay"]{background:#ece6f0;border-color:#ddd2e5;color:#4d3f5c}
+.bm-chip[data-part="essay"] span{color:#7a6890}
+.bm-chip[data-part="essay"].on{background:#4d3f5c;border-color:#4d3f5c;color:#f4eff7}
+.bm-chip[data-part="essay"].on span{color:#d3c6e0}
+@media (hover:hover){.bm-chip[data-part="essay"]:hover{border-color:#bfaed0}}
