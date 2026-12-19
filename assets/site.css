@@ -708,3 +708,6 @@ dialog.sheet[open] .sheet-in{animation:sheetUp .22s ease-out}
 @media (min-width:1000px){.v2 .brand .logo-bg{--h:28px}}
 @media (min-width:1000px) and (max-width:1180px){.v2 .brand .logo-bg{--h:25px}}
 .ft .logo-bg{--h:20px;margin-bottom:14px}
+/* 한의원 소개 페이지 링크 */
+.ab-more{display:inline-block;margin:12px 0 0 6px;padding:10px 4px;color:var(--gold-deep);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:420px){.ab-more{display:block;margin-left:0}}
